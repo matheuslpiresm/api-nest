@@ -1,11 +1,4 @@
-<div style="display: flex; align-items: center;">
-  <h1 style="margin: 0; padding-right: 15px; border-bottom: none;">Api Nest</h1>
-  <a href="http://nestjs.com/" target="blank">
-    <img src="https://nestjs.com/img/logo-small.svg" width="40" alt="Nest Logo" />
-  </a>
-</div>
-
-<hr>
+## Api Nest
 
 Este repositório é um projeto de estudo focado em construir uma API RESTful robusta e escalável utilizando NestJS e Prisma ORM.
 
